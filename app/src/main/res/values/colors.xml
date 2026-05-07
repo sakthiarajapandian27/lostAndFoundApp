@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pastel Primary Palette -->
+    <color name="pastel_lavender">#C8B4E3</color>
+    <color name="pastel_lavender_dark">#A78CC7</color>
+    <color name="pastel_mint">#B5DDD8</color>
+    <color name="pastel_mint_dark">#8CBFB9</color>
+    <color name="pastel_peach">#FFD6C0</color>
+    <color name="pastel_rose">#F2B8C6</color>
+    <color name="pastel_rose_dark">#E88FA6</color>
+    <color name="pastel_sky">#B8D8F5</color>
+    <color name="pastel_lemon">#FFF0B3</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_primary">#FDF8FF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_light">#F5EFF9</color>
+
+    <!-- Text -->
+    <color name="text_primary">#3A2D4A</color>
+    <color name="text_secondary">#7A6A8A</color>
+    <color name="text_hint">#B0A0C0</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Badge colours -->
+    <color name="badge_lost_text">#8B3A52</color>
+    <color name="badge_found_text">#2A6B65</color>
+
+    <!-- Status bar -->
+    <color name="colorPrimary">#C8B4E3</color>
+    <color name="colorPrimaryDark">#A78CC7</color>
+    <color name="colorAccent">#FFD6C0</color>
+</resources>

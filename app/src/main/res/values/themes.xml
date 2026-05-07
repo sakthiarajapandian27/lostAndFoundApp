@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LostFoundApplication" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/pastel_lavender</item>
+        <item name="colorPrimaryDark">@color/pastel_lavender_dark</item>
+        <item name="colorAccent">@color/pastel_peach</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+    </style>
+</resources>

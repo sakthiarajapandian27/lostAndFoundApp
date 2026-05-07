@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lost &amp; Found</string>
+    <string name="create_new_advert">Create a New Advert</string>
+    <string name="show_all_items">Show All Lost &amp; Found Items</string>
+    <string name="save">SAVE LISTING</string>
+    <string name="remove">REMOVE LISTING</string>
+    <string name="pick_image">Upload Image</string>
+    <string name="lost_found_items">Lost &amp; Found Items</string>
+    <string name="no_items">No listings yet.\nBe the first to post!</string>
+    <string name="filter_by_category">Filter by Category</string>
+</resources>
