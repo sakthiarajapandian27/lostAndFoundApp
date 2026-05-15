@@ -1,53 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.lostfound.app">
 
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Permissions ABOVE application -->
-
-    <uses-permission android:name="android.permission.INTERNET"/>
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
     <application
         android:allowBackup="true"
-        android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
-        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+        android:theme="@style/Theme.LostFoundApplication">
 
-        <!-- GOOGLE MAPS API KEY -->
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="YOUR_API_KEY_HERE"/>
-
-        <!-- REGISTER ACTIVITIES -->
-
-        <activity
-            android:name=".MapsActivity"/>
-
-        <activity
-            android:name=".CreateAdvertActivity"/>
-
-        <activity
-            android:name=".ShowAllItemsActivity"/>
-
-        <activity
-            android:name=".ItemDetailActivity"/>
+            android:value="KEY" />
 
         <activity
             android:name=".MainActivity"
             android:exported="true">
-
             <intent-filter>
-
-                <action android:name=
-                    "android.intent.action.MAIN"/>
-
-                <category android:name=
-                    "android.intent.category.LAUNCHER"/>
-
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-
         </activity>
+
+        <activity android:name=".CreateAdvertActivity" />
+        <activity android:name=".ShowAllItemsActivity" />
+        <activity android:name=".ItemDetailActivity" />
+
+        <activity android:name=".MapsActivity" />
 
     </application>
 

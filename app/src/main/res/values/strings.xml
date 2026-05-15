@@ -9,4 +9,5 @@
     <string name="lost_found_items">Lost &amp; Found Items</string>
     <string name="no_items">No listings yet.\nBe the first to post!</string>
     <string name="filter_by_category">Filter by Category</string>
+    <string name="google_maps_key">AIzaSyC4nuSmUgD5iW4RGFUTreAy-PufTPES2io</string>
 </resources>

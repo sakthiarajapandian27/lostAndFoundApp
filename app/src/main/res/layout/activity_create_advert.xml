@@ -13,7 +13,6 @@
         android:padding="16dp"
         android:paddingTop="60dp">
 
-
         <!-- LOST / FOUND -->
         <RadioGroup
             android:id="@+id/radio_group"
@@ -93,27 +92,56 @@
             android:layout_height="52dp"
             android:layout_marginBottom="16dp"
             android:background="@drawable/input_background"
-            android:hint="Date"
+            android:hint="Date (e.g. 15 May 2026)"
             android:padding="14dp"
             android:textSize="15sp" />
 
-        <!-- LOCATION -->
+        <!-- LOCATION — tapping opens Places Autocomplete -->
         <EditText
             android:id="@+id/et_location"
             android:layout_width="match_parent"
             android:layout_height="52dp"
-            android:layout_marginBottom="20dp"
+            android:layout_marginBottom="8dp"
             android:background="@drawable/input_background"
-            android:hint="Location"
+            android:hint="Tap to search location…"
             android:padding="14dp"
-            android:textSize="15sp" />
+            android:textSize="15sp"
+            android:focusable="false"
+            android:clickable="true"
+            android:cursorVisible="false" />
 
-        <Button
-            android:id="@+id/btn_pick_location"
+        <!-- LOCATION BUTTONS ROW -->
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="50dp"
-            android:text="PICK LOCATION ON MAP"
-            android:layout_marginTop="8dp"/>
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <!-- GET CURRENT LOCATION -->
+            <Button
+                android:id="@+id/btn_current_location"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="📍 CURRENT LOCATION"
+                android:textSize="11sp"
+                android:backgroundTint="#B3E5FC"
+                android:textColor="@android:color/black" />
+
+            <!-- PICK ON MAP -->
+            <Button
+                android:id="@+id/btn_pick_location"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="🗺 PICK ON MAP"
+                android:textSize="11sp"
+                android:backgroundTint="#C8E6C9"
+                android:textColor="@android:color/black" />
+
+        </LinearLayout>
 
         <!-- UPLOAD IMAGE -->
         <Button

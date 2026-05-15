@@ -1,7 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
-
-<fragment xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/map"
-    android:name="com.google.android.gms.maps.SupportMapFragment"
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"/>
+    android:layout_height="match_parent">
+
+    <!-- GOOGLE MAP FRAGMENT (full screen) -->
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- RADIUS CONTROL CARD (overlaid at bottom) -->
+    <LinearLayout
+        android:id="@+id/layout_radius"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#EEFFFFFF"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tv_radius_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Radius: 10 km"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <SeekBar
+            android:id="@+id/seekbar_radius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="49"
+            android:progress="9"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btn_apply_radius"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="APPLY RADIUS FILTER"
+            android:textSize="13sp"
+            android:backgroundTint="#1565C0"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+
+</RelativeLayout>

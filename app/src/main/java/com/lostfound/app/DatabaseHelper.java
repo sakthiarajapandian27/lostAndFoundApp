@@ -13,7 +13,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
     private static final String DATABASE_NAME = "LostFoundDB";
 
-    // UPDATED
     private static final int DATABASE_VERSION = 2;
 
     public static final String TABLE_ITEMS = "lost_found_items";
@@ -29,7 +28,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     public static final String COL_IMAGE_PATH = "image_path";
     public static final String COL_TIMESTAMP = "timestamp";
 
-    // NEW
     public static final String COL_LAT = "latitude";
     public static final String COL_LNG = "longitude";
 
@@ -229,7 +227,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         item.setTimestamp(cursor.getString(
                 cursor.getColumnIndexOrThrow(COL_TIMESTAMP)));
 
-        // NEW
 
         item.setLatitude(cursor.getDouble(
                 cursor.getColumnIndexOrThrow(COL_LAT)));
