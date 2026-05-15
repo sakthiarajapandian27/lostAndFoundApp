@@ -1,6 +1,7 @@
 package com.lostfound.app;
 
 public class LostFoundItem {
+
     private int id;
     private String postType;
     private String name;
@@ -12,11 +13,25 @@ public class LostFoundItem {
     private String imagePath;
     private String timestamp;
 
+    // NEW
+    private double latitude;
+    private double longitude;
+
     public LostFoundItem() {}
 
-    public LostFoundItem(int id, String postType, String name, String phone,
-                         String description, String date, String location,
-                         String category, String imagePath, String timestamp) {
+    public LostFoundItem(int id,
+                         String postType,
+                         String name,
+                         String phone,
+                         String description,
+                         String date,
+                         String location,
+                         String category,
+                         String imagePath,
+                         String timestamp,
+                         double latitude,
+                         double longitude) {
+
         this.id = id;
         this.postType = postType;
         this.name = name;
@@ -27,35 +42,105 @@ public class LostFoundItem {
         this.category = category;
         this.imagePath = imagePath;
         this.timestamp = timestamp;
+        this.latitude = latitude;
+        this.longitude = longitude;
     }
 
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    public int getId() {
+        return id;
+    }
 
-    public String getPostType() { return postType; }
-    public void setPostType(String postType) { this.postType = postType; }
+    public void setId(int id) {
+        this.id = id;
+    }
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
+    public String getPostType() {
+        return postType;
+    }
 
-    public String getPhone() { return phone; }
-    public void setPhone(String phone) { this.phone = phone; }
+    public void setPostType(String postType) {
+        this.postType = postType;
+    }
 
-    public String getDescription() { return description; }
-    public void setDescription(String description) { this.description = description; }
+    public String getName() {
+        return name;
+    }
 
-    public String getDate() { return date; }
-    public void setDate(String date) { this.date = date; }
+    public void setName(String name) {
+        this.name = name;
+    }
 
-    public String getLocation() { return location; }
-    public void setLocation(String location) { this.location = location; }
+    public String getPhone() {
+        return phone;
+    }
 
-    public String getCategory() { return category; }
-    public void setCategory(String category) { this.category = category; }
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
 
-    public String getImagePath() { return imagePath; }
-    public void setImagePath(String imagePath) { this.imagePath = imagePath; }
+    public String getDescription() {
+        return description;
+    }
 
-    public String getTimestamp() { return timestamp; }
-    public void setTimestamp(String timestamp) { this.timestamp = timestamp; }
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    public String getDate() {
+        return date;
+    }
+
+    public void setDate(String date) {
+        this.date = date;
+    }
+
+    public String getLocation() {
+        return location;
+    }
+
+    public void setLocation(String location) {
+        this.location = location;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    public void setCategory(String category) {
+        this.category = category;
+    }
+
+    public String getImagePath() {
+        return imagePath;
+    }
+
+    public void setImagePath(String imagePath) {
+        this.imagePath = imagePath;
+    }
+
+    public String getTimestamp() {
+        return timestamp;
+    }
+
+    public void setTimestamp(String timestamp) {
+        this.timestamp = timestamp;
+    }
+
+    // NEW
+
+    public double getLatitude() {
+        return latitude;
+    }
+
+    public void setLatitude(double latitude) {
+        this.latitude = latitude;
+    }
+
+    public double getLongitude() {
+        return longitude;
+    }
+
+    public void setLongitude(double longitude) {
+        this.longitude = longitude;
+    }
 }
